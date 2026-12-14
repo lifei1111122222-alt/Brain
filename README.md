@@ -1,4 +1,4 @@
-# Reproducibility and Local Fidelity of Sensor Attributions in MEG-Based Speech Detection
+# MEG-Based Speech Detection for Human–Machine Interfaces: How Well Do Sensor Attributions Explain Within-Segment Changes in Decoder Scores?
 
 This repository contains the [analysis notebook](experiement.ipynb) for a study of MEG speech detection during audiobook listening. The analysis distinguishes two questions. Do independently trained models highlight similar sensor locations? Within a single speech segment, how closely do the signed effects at those locations follow the change in the complete decoder’s score?
 
